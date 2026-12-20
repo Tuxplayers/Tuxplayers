@@ -17,7 +17,7 @@ _Version: Sun Dec 20 2026_
 | Repository | Description / Focus | Status |
 |-----------|---------------------|--------|
 | [COMTUX](https://github.com/Tuxplayers/comtux) | Local Linux/KDE voice & accessibility assistant (PipeWire/SoX, Whisper, Piper, Ollama) — ~1.5 yrs dev, now on GitHub | 🚀 Born on GitHub (v4.0.50, 20.12.2026) |
-| [tux-yt-stream](https://github.com/Tuxplayers/tux-yt-stream) | Lightweight Linux video streaming GUI (Python, CustomTkinter, mpv, yt-dlp) — Preview | 🚧 Preview |
+| [tux-yt-stream](https://github.com/Tuxplayers/tux-yt-stream) | Eigenständiger Linux-Video-Player mit GUI (Python, CustomTkinter, mpv, yt-dlp) | ✅ Ready (v0.1.9) |
 | [Musikstudio](https://github.com/Tuxplayers/musikstudio) | Music Studio Management | ✅ Ready |
 | [pipewire-audio-video-test](https://github.com/Tuxplayers/pipewire-audio-video-test) | PipeWire audio/video testing scripts/configs | ✅ Public |
 | [Tuxplayers](https://github.com/Tuxplayers/Tuxplayers) | Config files & profile README | ✅ Public |

@@ -12,12 +12,11 @@ Linux Arch Linux | Python | Music Production
 
 ---
 ## 🏗️ Public Projects Overview  
-_Version: Sun Dec 06 2026_
+_Version: Sun Dec 20 2026_
 
 | Repository | Description / Focus | Status |
 |-----------|---------------------|--------|
-| [COMTUX](https://github.com/Tuxplayers/comtux) | Communication with Linux & KDE — Lokaler Sprachassistent & Barrierefreiheit (PipeWire/SoX, Whisper, Piper, Ollama) | 🚀 Born on GitHub (20.12.2026) |### COMTUX — ~1.5 Years in Development (Now on GitHub)
-Developed iteratively over roughly 1.5 years as a privacy-focused Linux/KDE voice and accessibility assistant (PipeWire/SoX, Whisper, Piper, Ollama)[cite: 9]. The repository now publishes the `v4.0.50` baseline with documentation and tests—contributors, feedback, and technical reviews are welcome.
+| [COMTUX](https://github.com/Tuxplayers/comtux) | Local Linux/KDE voice & accessibility assistant (PipeWire/SoX, Whisper, Piper, Ollama) — ~1.5 yrs dev, now on GitHub | 🚀 Born on GitHub (v4.0.50, 20.12.2026) |
 | [tux-yt-stream](https://github.com/Tuxplayers/tux-yt-stream) | Lightweight Linux video streaming GUI (Python, CustomTkinter, mpv, yt-dlp) — Preview | 🚧 Preview |
 | [Musikstudio](https://github.com/Tuxplayers/musikstudio) | Music Studio Management | ✅ Ready |
 | [pipewire-audio-video-test](https://github.com/Tuxplayers/pipewire-audio-video-test) | PipeWire audio/video testing scripts/configs | ✅ Public |
@@ -26,6 +25,10 @@ Developed iteratively over roughly 1.5 years as a privacy-focused Linux/KDE voic
 | [studio-audio-manager](https://github.com/Tuxplayers/studio-audio-manager) | Audio Management & Recording Tools | ✅ Ready |
 | [TuxBackup](https://github.com/Tuxplayers/TuxBackup) | Multiplattform-Backup-System mit GUI (Linux, Windows, macOS) | ✅ Ready | 
 | [TUX-Guitar-Tuner](https://github.com/Tuxplayers/TUX-Guitar-Tuner) | Linux-nativer Gitarrenstimmer — Auto-Saiten-Erkennung, HPS, PipeWire | ✅ Ready |
+
+### COMTUX — ~1.5 Years in Development (Now on GitHub)
+Developed iteratively over roughly 1.5 years as a privacy-focused Linux/KDE voice and accessibility assistant (PipeWire/SoX, Whisper, Piper, Ollama). The repository now publishes the `v4.0.50` baseline with documentation and tests — contributors, feedback, and technical reviews are welcome.
+
 ### About This Repository
 
 **tuxplayer-studio** is an automated lyrics video generator using Blender, Bash, and Python designed to help musicians quickly produce professional lyric videos.

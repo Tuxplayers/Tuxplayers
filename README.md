@@ -16,7 +16,7 @@ _Version: Sun Dec 06 2026_
 
 | Repository | Description / Focus | Status |
 |-----------|---------------------|--------|
-| **COMTUX** *(Release 18.12.2026)* | Communication with Linux & KDE — Lokaler Sprachassistent & Barrierefreiheit (PipeWire/SoX, Whisper, Piper, Ollama) | ⏳ Release 18.12.2026 |
+| [COMTUX](https://github.com/Tuxplayers/comtux) | Communication with Linux & KDE — Lokaler Sprachassistent & Barrierefreiheit (PipeWire/SoX, Whisper, Piper, Ollama) | 🚀 Born on GitHub (20.12.2026) |
 | [tux-yt-stream](https://github.com/Tuxplayers/tux-yt-stream) | Lightweight Linux video streaming GUI (Python, CustomTkinter, mpv, yt-dlp) — Preview | 🚧 Preview |
 | [Musikstudio](https://github.com/Tuxplayers/musikstudio) | Music Studio Management | ✅ Ready |
 | [pipewire-audio-video-test](https://github.com/Tuxplayers/pipewire-audio-video-test) | PipeWire audio/video testing scripts/configs | ✅ Public |

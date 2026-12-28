@@ -8,11 +8,11 @@
 
 ---
 
-Linux Arch Linux | Python | Music Production
+Linux Arch Linux | Python | Music Production | KDE
 
 ---
 ## 🏗️ Public Projects Overview  
-_Version: Sun Dec 20 2026_
+_Version: Mon Dec 28 2026_
 
 | Repository | Description / Focus | Status |
 |-----------|---------------------|--------|
@@ -29,6 +29,11 @@ _Version: Sun Dec 20 2026_
 
 ### COMTUX — ~1.5 Years in Development (Now on GitHub)
 Developed iteratively over roughly 1.5 years as a privacy-focused Linux/KDE voice and accessibility assistant (PipeWire/SoX, Whisper, Piper, Ollama). The repository now publishes the `v4.0.50` baseline with documentation and tests — contributors, feedback, and technical reviews are welcome.
+
+### TUXPLAYER Video Audio Optimizer Pro — v4.2.2
+All-in-one Linux desktop utility for video/audio optimization, DaVinci Resolve codec preparation (DNxHR / ProRes), multi-segment trimming with integrated `mpv` preview, custom watermarks, and native KDE Dolphin integration.
+
+- 🔗 Repository: [video-audio-optimizer](https://github.com/Tuxplayers/video-audio-optimizer)
 
 ### About This Repository
 
